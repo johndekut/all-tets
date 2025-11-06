@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<style>
+  body{
+    background-color: bisque;
+    color: white;
+    padding: 0;
+    border: 0;
+  }
+  .grandparent{
+    background-color: red;
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .grandparent, .parent, .child{
+  position: absolute;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  top: 50%;
+  left: 50%;
+  }
+    .parent{
+    background-color:blue;
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+ 
+  }
+  .child{
+    background-color:green;
+   
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    
+  }
+
+</style>
+<body>
+
+<div class="grandparent">
+  <div class="parent">
+    <div class="child"> </div>
+  </div>
+</div>
+
+
+  <script src="eventListener.js"></script>
+</body>
+</html>
