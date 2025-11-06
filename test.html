@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <h1 id="heading">Welcome to my tests</h1>
+
+
+  <ul id="test">
+    
+  </ul>
+
+  <script>
+
+
+    document.getElementById("heading")
+    heading.style.color = "green"
+
+    const myTests = [
+      {
+        name: "functions"
+      },
+      {
+        name: "variables"
+      },
+      {
+        name: "data types"
+      },
+      {
+        name: "dom"
+      },
+    ]
+
+    const test = document.getElementById("test")
+
+    myTests.forEach((t) => {
+      //create a new element
+      const newList = document.createElement("li")
+      //give a value to the created element
+      newList.innerText = t.name
+
+      test.appendChild(newList)
+    })
+
+  </script>
+</body>
+
+</html>
